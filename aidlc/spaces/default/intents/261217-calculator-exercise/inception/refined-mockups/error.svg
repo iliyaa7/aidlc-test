@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 604" width="390" height="604" font-family="Segoe UI,Arial,sans-serif" role="img" aria-label="Calculator, error state">
+<rect x="0" y="0" width="390" height="604" rx="0" fill="#0c121b" stroke="#0c121b"/>
+<rect x="14" y="18" width="362" height="568" rx="20" fill="#17232f" stroke="#304150"/>
+<rect x="36" y="44" width="36" height="36" rx="12" fill="#22453f" stroke="#22453f"/><text x="44" y="70" fill="#7ce8c4" font-size="26" font-weight="600">×</text><text x="85" y="71" fill="#eff5f5" font-size="27" font-weight="650">Multiply</text>
+<text x="36" y="130" fill="#afc1ce" font-size="15" font-weight="600">Number 1</text><rect x="36" y="142" width="318" height="56" rx="12" fill="#101821" stroke="#ffaaa5"/><text x="50" y="178" fill="#eff5f5" font-size="22" font-weight="500">1234567890.1234567</text><text x="36" y="310" fill="#afc1ce" font-size="15" font-weight="600">Number 2</text><rect x="36" y="322" width="318" height="56" rx="12" fill="#101821" stroke="#526474"/><text x="50" y="358" fill="#eff5f5" font-size="22" font-weight="500">4</text>
+<text x="36" y="221" fill="#ffaaa5" font-size="15" font-weight="600">Please enter a valid number.</text><text x="41" y="244" fill="#ffaaa5" font-size="14" font-weight="500">•  Maximum 9 integer digits.</text><text x="41" y="265" fill="#ffaaa5" font-size="14" font-weight="500">•  Maximum 6 decimal digits.</text>
+<rect x="36" y="402" width="318" height="52" rx="12" fill="#7ce8c4" stroke="#7ce8c4"/><g text-anchor="middle"><text x="195" y="435" fill="#102820" font-size="18" font-weight="700">Multiply</text></g>
+<path d="M36 480H354" stroke="#354654"/>
+<text x="36" y="511" fill="#afc1ce" font-size="16" font-weight="600">Result</text><text x="36" y="553" fill="#7ce8c4" font-size="32" font-weight="600"></text>
+</svg>
