@@ -7,21 +7,20 @@
 
 ## Way of Working
 
-<!-- Affirmed during practices-discovery. Example: -->
-<!-- We use GitHub Flow with feature branches. Branches live 3-5 days max. -->
-<!-- Hotfixes branch from main and merge back via expedited review. -->
+- **Integration branch**: main
+
+We work directly on main and keep changes local.
 
 ## Walking Skeleton
 
-<!-- Affirmed during practices-discovery. Example: -->
-<!-- We don't run a walking skeleton — our deployment pipeline is mature -->
-<!-- and the slice cost outweighs the value at our maturity stage. -->
+We build one calculator unit without a separate initial demonstration.
 
 ## Testing Posture
 
-<!-- Affirmed during practices-discovery. Example: -->
-<!-- We use BDD. Specifications drive scenarios; scenarios drive code. -->
-<!-- Each Unit ships with feature files in /features/. -->
+- **Methodology**: tdd
+- **Ordering**: We write a test for each behavior, confirm it fails for the expected reason, implement the behavior and rerun the tests until they pass.
+- **Methodology evidence**: The team selected failing tests first in question 4.
+- We follow the Standard test strategy and keep existing tests passing. Classic adds no minimum coverage percentage.
 
 ## Guard Policy
 
@@ -29,14 +28,11 @@
 
 ## Deployment
 
-<!-- Affirmed during practices-discovery. -->
+We run locally with no remote push or deployment.
 
 ## Code Style
 
-<!-- Team-specific conventions beyond the linter. Example: -->
-<!-- - Prefer named exports over default exports -->
-<!-- - All async functions return Result<T, E>, never throw -->
-
+We format React and TypeScript code with Prettier and run ESLint for code checks. Both checks must pass before any merge.
 ## Forbidden
 
 <!-- Team-specific forbidden patterns -->
