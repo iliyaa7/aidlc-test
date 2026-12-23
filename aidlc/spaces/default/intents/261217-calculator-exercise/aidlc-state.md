@@ -44,6 +44,12 @@
 - **Construction Iteration**: unit-major
 - **Construction Execution**: serial
 
+- **Parked**: 2026-12-23T13:04:13Z
+
+- **Parked At Stage**: domain-design
+
+- **Parked By**: person
+
 ## Phase Progress
 <!-- Status values: Pending, Active, Verified, Skipped -->
 
@@ -104,7 +110,7 @@
 - **Current Stage**: domain-design
 - **Next Stage**: units-generation
 - **Status**: Running
-- **Last Updated**: 2026-12-17T19:55:02Z
+- **Last Updated**: 2026-12-23T13:04:13Z
 
 ## Session Resume Point
 - **Last Completed Stage**: refined-mockups

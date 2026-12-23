@@ -6,5 +6,17 @@
     "scope": "classic",
     "status": "in-flight",
     "request": "8352065c"
+  },
+  {
+    "uuid": "01a2a33a-860d-7080-a99d-cf41c3d2ffb5",
+    "slug": "repository-onboarding",
+    "dirName": "261223-repository-onboarding",
+    "scope": "repo-onboarding",
+    "status": "in-flight",
+    "request": "9617c808",
+    "repos": [
+      "engage-iliya",
+      "web_project_3"
+    ]
   }
 ]

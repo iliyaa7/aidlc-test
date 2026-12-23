@@ -2818,3 +2818,179 @@
 **Stage**: refined-mockups
 
 ---
+
+## Artifact Created
+**Timestamp**: 2026-12-17T19:57:25Z
+**Event**: ARTIFACT_CREATED
+**Tool**: Write
+**File**: <project-dir>/aidlc/spaces/default/intents/261217-calculator-exercise/inception/domain-design/domain-design-questions.md
+**Context**: inception > domain-design > domain-design-questions.md
+
+---
+
+## Decision Recorded
+**Timestamp**: 2026-12-17T19:57:26Z
+**Event**: DECISION_RECORDED
+**Stage**: domain-design
+**Decision**: Q1. How should we separate the calculator logic from the screen?
+**Options**: Two parts with one calculator module,Three parts with separate validation and math modules,Other (please specify)
+**Question Id**: 8f0227c7
+**Question Type**: stage-question
+**Question Chat**: 01a2835a-bc18-71e0-85b8-1ea6b0ba4e49
+**Question Shows**: sha256:cc20318fea2a9618dda57507b23206b797d001cc9e9396321d24877e69fada4f
+
+---
+
+## Error Logged
+**Timestamp**: 2026-12-23T13:00:03Z
+**Event**: ERROR_LOGGED
+**Tool**: aidlc-utility
+**Command**: aidlc-utility scope-save --help
+**Error**: scope-save does not accept --help.\nUsage: scope-save --name <name> [--keywords <word,...>] [--intent <slug>] [--space <name>] [--project-dir <path>]
+
+---
+
+## Session Resume
+**Timestamp**: 2026-12-23T13:03:55Z
+**Event**: SESSION_RESUMED
+**Source**: resume
+**Session**: 01a2835a-bc18-71e0-85b8-1ea6b0ba4e49
+
+---
+
+## Human Turn
+**Timestamp**: 2026-12-23T13:03:59Z
+**Event**: HUMAN_TURN
+**Session**: 01a2835a-bc18-71e0-85b8-1ea6b0ba4e49
+**Origin**: person
+**Source**: typed
+**Reply**: command
+**Message Id**: 77daba86
+**Open Questions**: 8f0227c7
+**Questions Digest**: {"file":"aidlc/spaces/default/intents/261217-calculator-exercise/inception/domain-design/domain-design-questions.md","entries":{"Q1":"cccdb1cb89720c8b","Q2":"8cdb61f5a6b48060"}}
+
+---
+
+## Workflow Parked
+**Timestamp**: 2026-12-23T13:04:13Z
+**Event**: WORKFLOW_PARKED
+**Stage**: domain-design
+
+---
+
+## Session End
+**Timestamp**: 2026-12-23T13:04:23Z
+**Event**: SESSION_ENDED
+**Reason**: inferred - Codex has no SessionEnd event (D-4); reconciled at next SessionStart. Prior session 01a2835a-bc18-71e0-85b8-1ea6b0ba4e49 last seen 2026-12-23T13:03:53.922Z.
+**Session**: 01a2835a-bc18-71e0-85b8-1ea6b0ba4e49
+
+---
+
+## Human Turn
+**Timestamp**: 2026-12-23T13:04:25Z
+**Event**: HUMAN_TURN
+**Session**: 01a2a300-ac6f-7793-893b-0b559a910d24
+**Origin**: person
+**Source**: typed
+**Message Id**: f7c63b1e
+**Questions Digest**: {"file":"aidlc/spaces/default/intents/261217-calculator-exercise/inception/domain-design/domain-design-questions.md","entries":{"Q1":"cccdb1cb89720c8b","Q2":"8cdb61f5a6b48060"}}
+
+---
+
+## Guardrail Loaded
+**Timestamp**: 2026-12-23T14:05:34Z
+**Event**: GUARDRAIL_LOADED
+**Scope**: all
+**Path**: .codex/aidlc-rules/
+**Rule count**: 7
+
+---
+
+## Health Check
+**Timestamp**: 2026-12-23T14:05:34Z
+**Event**: HEALTH_CHECKED
+**Request**: /aidlc --doctor
+**Details**: 66 passed, 0 failed
+
+---
+
+## Question Asked
+**Timestamp**: 2026-12-23T14:06:49Z
+**Event**: QUESTION_ASKED
+**Question Id**: 9617c808
+**Question Type**: new-work-routing
+**Question Chat**: 01a2a339-74dd-7770-bfe7-38a6d430d6d2
+**Question Shows**: sha256:adca46e20dde5b8a799b43dafd4b11615946e4de8db228f33fdf60e1c001e1e4
+**Stage**: domain-design
+**Options**: ["Separate new piece of work","Part of the active work","Reshape the active work"]
+**State Digest**: a2509c452a2c2bbb3785f61f7a7e988dc9acc2cd9a22ac9c5054217750dbc7a5
+**Question Text SHA-256**: 969372c3bc25ac25d79e80e99669e19c0840cc906afa383683fbaf49c7232e58
+
+---
+
+## Request Routed
+**Timestamp**: 2026-12-23T14:07:26Z
+**Event**: REQUEST_ROUTED
+**Request**: 9617c808
+**Session**: 01a2a339-74dd-7770-bfe7-38a6d430d6d2
+
+---
+
+## Guardrail Loaded
+**Timestamp**: 2026-12-23T14:16:24Z
+**Event**: GUARDRAIL_LOADED
+**Scope**: all
+**Path**: .codex/aidlc-rules/
+**Rule count**: 7
+
+---
+
+## Health Check
+**Timestamp**: 2026-12-23T14:16:24Z
+**Event**: HEALTH_CHECKED
+**Request**: /aidlc --doctor
+**Details**: 65 passed, 0 failed
+
+---
+
+## Guardrail Loaded
+**Timestamp**: 2026-12-23T14:23:57Z
+**Event**: GUARDRAIL_LOADED
+**Scope**: all
+**Path**: .codex/aidlc-rules/
+**Rule count**: 7
+
+---
+
+## Health Check
+**Timestamp**: 2026-12-23T14:23:57Z
+**Event**: HEALTH_CHECKED
+**Request**: /aidlc --doctor
+**Details**: 65 passed, 0 failed
+
+---
+
+## Guardrail Loaded
+**Timestamp**: 2026-12-23T14:32:09Z
+**Event**: GUARDRAIL_LOADED
+**Scope**: all
+**Path**: .codex/aidlc-rules/
+**Rule count**: 7
+
+---
+
+## Health Check
+**Timestamp**: 2026-12-23T14:32:09Z
+**Event**: HEALTH_CHECKED
+**Request**: /aidlc --doctor
+**Details**: 67 passed, 0 failed
+
+---
+
+## Session End
+**Timestamp**: 2026-12-23T14:39:00Z
+**Event**: SESSION_ENDED
+**Reason**: inferred - Codex has no SessionEnd event (D-4); reconciled at next SessionStart. Prior session 01a2a300-ac6f-7793-893b-0b559a910d24 last seen 2026-12-23T13:04:23.086Z.
+**Session**: 01a2a300-ac6f-7793-893b-0b559a910d24
+
+---
